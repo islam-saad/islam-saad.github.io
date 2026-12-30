@@ -226,6 +226,7 @@ const mini = (() => {
     const mid = secs.find(e => { const b = e.getBoundingClientRect(); return b.top <= vh * .45 && b.bottom > vh * .45; }) || secs[0];
     const strong = /255, 255, 255|233, 236, 251|255, 234, 242|255, 231, 224|255, 201, 60|#fff|#FFC93C/i.test(v);
     mini.set(mid === secs[0] ? 'logo' : map[mid.id] || 'logo', d ? ['#ffffff', '#19D39E'] : strong ? ['#121417', '#FF5A36'] : ['#ffffff', '#121417']);
+    $('#wa').classList.toggle('up', mid !== secs[0] && mid.id !== 'contact');
     mode.classList.toggle('up', !!map[mid.id] || mid.id === 'outside' && $('#outside').getBoundingClientRect().top > 0);
   }
   if (calm) { const f = () => chrome(innerHeight); addEventListener('scroll', f, { passive: true }); f(); }
@@ -233,7 +234,7 @@ const mini = (() => {
     root.classList.add('moves');
     /* 1. Colour runs through the letters: several colours at once, then each word settles */
     const HUES = { light: ['#FF5A36', '#00A878', '#1F2A6B', '#E0187A', '#00A878'], dark: ['#FF5A36', '#FFC93C', '#19D39E', '#8FA2FF', '#FF9CC2'], green: ['#ffffff', '#FFE27A', '#1F2A6B', '#ffffff', '#FFE27A'], coral: ['#ffffff', '#FFE27A', '#1F2A6B', '#ffffff', '#FFE27A'], sun: ['#B3260A', '#1F2A6B', '#00694B', '#B3260A', '#8A0F4D'] };
-    const tone = s => s.matches('.intro,.clm,.contact') ? 'dark' : s.matches('.career') ? 'green' : s.matches('.event') ? 'coral' : s.matches('.outside') ? 'sun' : 'light';
+    const tone = s => s.matches('.intro,.clm,.contact,.ai') ? 'dark' : s.matches('.career') ? 'green' : s.matches('.event') ? 'coral' : s.matches('.outside') ? 'sun' : 'light';
     const OFF = { light: '#d3d6da', dark: '#3c4148', green: '#ffffff', coral: '#ffffff', sun: '#ffffff' };
     function split(el, text) {
       if (text != null) el.textContent = text; el.dataset.split = 1; const byLetter = el.tagName === 'H2' && !el.closest('.hold');
