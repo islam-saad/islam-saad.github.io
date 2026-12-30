@@ -33,6 +33,7 @@
     <a href="#work">Work</a>
     <a href="#outside">Outside pharma</a>
     <a href="#how">How I build</a>
+    <a href="#videos">Videos</a>
     <a href="#career">Career</a>
     <a href="assets/IslamSaad_CV.pdf" download>CV</a>
   </nav>
@@ -48,7 +49,7 @@
     <div class="hero-text">
       <h1>I build the <a href="#mailer">mailers</a>, <a href="#clm">CLM decks</a>, <a href="#banners">banners</a>, <a href="#landing">landing pages</a> and <a href="#event">event apps</a> pharma teams put in front of doctors.</h1>
       <p>I’m Islam Saad, a digital producer and developer based in Cairo. For 7+ years I’ve turned briefs and designs into work that holds up on every screen, in pharma and outside it.</p>
-      <div class="ask"><a class="btn" href="#contact">Start a project</a><a href="assets/IslamSaad_CV.pdf" download>Download my CV</a></div>
+      <div class="ask"><a class="btn" href="#contact">Start a project</a><a href="https://wa.me/201025247180?text=Hi%20Islam%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">WhatsApp me</a><a href="assets/IslamSaad_CV.pdf" download>Download my CV</a></div>
     </div>
   </div>
 </section>
@@ -215,6 +216,40 @@
   </div>
 </section>
 
+<!-- AI -->
+<section class="ai" id="ai">
+  <div class="ai-text">
+    <h2 data-fill>AI looks first. I look last.</h2>
+    <p>I use AI in my code and in my checks. It makes me faster and it catches what tired eyes miss. It doesn’t get to sign anything off.</p>
+    <dl>
+      <div><dt>What it helps with</dt><dd>Writing and tidying code, and comparing a build with its design.</dd></div>
+      <div><dt>What stays with me</dt><dd>Deciding which differences matter, and reviewing every piece before it goes out.</dd></div>
+      <div><dt>What I keep out of it</dt><dd>I prefer not to put real client files into AI tools.</dd></div>
+    </dl>
+  </div>
+  <div class="cmp" id="cmp">
+    <div class="pair">
+      <figure><svg id="cmpA" role="img" aria-label="A small email drawn in pixels, the design"></svg><figcaption>Design</figcaption></figure>
+      <figure><svg id="cmpB" role="img" aria-label="The same email, the build"></svg><figcaption>Build</figcaption></figure>
+    </div>
+    <p class="cmp-say" id="cmpSay" role="status">Same email? Look closely before you press.</p>
+    <button class="play" type="button" id="cmpGo">Compare them</button>
+    <p class="small">A scripted demo. No AI runs on this page.</p>
+  </div>
+</section>
+
+<!-- Videos. data-live is when each one is posted; until then the card shows the date and can't be played. -->
+<section class="videos" id="videos">
+  <h2 data-fill>Pixel by Pixel</h2>
+  <p class="lead">Short videos about what happens behind the screen. About 20 seconds each, no jargon.</p>
+  <div class="reel">
+    <figure data-live="2027-01-06T11:00:00+02:00"><video src="assets/video/ep1-en.mp4" poster="assets/video/ep1-en.jpg" preload="none" playsinline controls width="720" height="900"></video><figcaption><b>Same slide, before and after</b><span>What changes when a PDF becomes a CLM slide</span></figcaption></figure>
+    <figure data-live="2027-01-10T11:00:00+02:00"><video src="assets/video/ep2-en.mp4" poster="assets/video/ep2-en.jpg" preload="none" playsinline controls width="720" height="900"></video><figcaption><b>The six steps behind one email</b><span>From the brief to the inbox</span></figcaption></figure>
+    <figure data-live="2027-01-20T11:00:00+02:00"><video src="assets/video/ep4-en.mp4" poster="assets/video/ep4-en.jpg" preload="none" playsinline controls width="720" height="900"></video><figcaption><b>Fine in Gmail, broken in Outlook</b><span>Why it happens, and what fixes it</span></figcaption></figure>
+  </div>
+  <p class="more">More on <a href="https://www.linkedin.com/in/islam-saad22992/recent-activity/all/" target="_blank" rel="noopener">LinkedIn</a>, and in Arabic on <a href="https://www.instagram.com/islam22saad/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.tiktok.com/@islamsaad229" target="_blank" rel="noopener">TikTok</a>.</p>
+</section>
+
 <!-- Career -->
 <section class="career" id="career">
   <h2 data-fill>Where I’ve worked</h2>
@@ -265,8 +300,11 @@
   <svg class="mark" viewBox="34 23 133 154" aria-hidden="true"><g data-logo></g></svg>
 </section>
 </main>
+<a class="wa" id="wa" href="https://wa.me/201025247180?text=Hi%20Islam%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">WhatsApp</a>
 <div class="mode" id="mode" role="group" aria-label="Which client are the demos for?"><button type="button" data-m="pharma" aria-pressed="true">Pharma</button><button type="button" data-m="other" aria-pressed="false">Outside pharma</button></div>
-<footer><span>© <span id="yr">2027</span> Islam Saad</span><span lang="ar" dir="rtl">صُنع في القاهرة</span></footer>
+<footer><span>© <span id="yr">2027</span> Islam Saad</span><button type="button" id="cookies">Cookies</button><span lang="ar" dir="rtl">صُنع في القاهرة</span></footer>
+<script src="js/extra.js"></script>
 <script src="js/main.js"></script>
+<script src="js/count.js"></script>
 </body>
 </html>
